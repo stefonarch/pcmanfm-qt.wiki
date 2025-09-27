@@ -1,7 +1,3 @@
-# PCManFM-Qt
-
-## Custom Actions
-
 Custom user actions can be defined and added to the right-click menus (aka. context menus) of files/folders. Each action may be limited to certain file types or certain places, so that it shows up only with those types and inside those places.
 
 For PCManFM-Qt to see a change in custom actions, it needs to be restarted from *LXQt Session Settings* → *Desktop*.
